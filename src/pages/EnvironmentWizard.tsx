@@ -72,10 +72,10 @@ const EnvironmentWizard = () => {
       { name: 'REDIS_URL', value: 'redis://localhost:6379', required: false },
     ],
     configFiles: [
-      { name: 'package.json', path: '/package.json', type: 'npm', detected: true },
+      { name: 'package.json', path: import.meta.env.BASE_URL + 'package.json', type: 'npm', detected: true },
       { name: '.env.example', path: '/.env.example', type: 'environment', detected: true },
       { name: 'docker-compose.yml', path: '/docker-compose.yml', type: 'docker', detected: true },
-      { name: 'tsconfig.json', path: '/tsconfig.json', type: 'typescript', detected: true },
+      { name: 'tsconfig.json', path: import.meta.env.BASE_URL + 'tsconfig.json', type: 'typescript', detected: true },
       { name: 'requirements.txt', path: '/requirements.txt', type: 'python', detected: true },
       { name: '.gitignore', path: '/.gitignore', type: 'git', detected: true },
     ],

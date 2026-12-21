@@ -38,7 +38,7 @@ const Settings = () => {
   const [orgSettings, setOrgSettings] = useState({
     name: 'TechCorp Inc.',
     domain: 'techcorp.com',
-    logo: '/logos/techcorp.png',
+    logo: import.meta.env.BASE_URL + 'logos/techcorp.png',
     timezone: 'America/Los_Angeles',
     language: 'en',
     maxEnvironments: 100,

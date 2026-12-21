@@ -51,7 +51,7 @@ const Profile = () => {
     linkedin: 'sarahchen',
     timezone: 'America/Los_Angeles',
     language: 'en',
-    avatar: '/avatars/sarah.jpg'
+    avatar: import.meta.env.BASE_URL + 'avatars/sarah.jpg'
   });
 
   // Notification settings

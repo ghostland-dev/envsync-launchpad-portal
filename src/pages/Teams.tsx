@@ -87,7 +87,7 @@ const Teams = () => {
       role: 'admin',
       teams: ['Frontend Team', 'DevOps Team'],
       lastActive: '2024-01-18T10:30:00Z',
-      avatar: '/avatars/sarah.jpg',
+      avatar: import.meta.env.BASE_URL + 'avatars/sarah.jpg',
       status: 'active'
     },
     {
@@ -97,7 +97,7 @@ const Teams = () => {
       role: 'team_lead',
       teams: ['Backend Team'],
       lastActive: '2024-01-18T09:15:00Z',
-      avatar: '/avatars/mike.jpg',
+      avatar: import.meta.env.BASE_URL + 'avatars/mike.jpg',
       status: 'active'
     },
     {
@@ -107,7 +107,7 @@ const Teams = () => {
       role: 'team_lead',
       teams: ['DevOps Team'],
       lastActive: '2024-01-17T16:45:00Z',
-      avatar: '/avatars/alex.jpg',
+      avatar: import.meta.env.BASE_URL + 'avatars/alex.jpg',
       status: 'active'
     },
     {
@@ -117,7 +117,7 @@ const Teams = () => {
       role: 'team_lead',
       teams: ['Data Team'],
       lastActive: '2024-01-18T08:20:00Z',
-      avatar: '/avatars/emma.jpg',
+      avatar: import.meta.env.BASE_URL + 'avatars/emma.jpg',
       status: 'active'
     },
     {
@@ -127,7 +127,7 @@ const Teams = () => {
       role: 'member',
       teams: ['Backend Team', 'Data Team'],
       lastActive: '2024-01-18T11:00:00Z',
-      avatar: '/avatars/david.jpg',
+      avatar: import.meta.env.BASE_URL + 'avatars/david.jpg',
       status: 'active'
     },
     {
@@ -137,7 +137,7 @@ const Teams = () => {
       role: 'member',
       teams: ['Frontend Team'],
       lastActive: '2024-01-16T14:30:00Z',
-      avatar: '/avatars/lisa.jpg',
+      avatar: import.meta.env.BASE_URL + 'avatars/lisa.jpg',
       status: 'inactive'
     }
   ]);
